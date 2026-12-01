@@ -1,0 +1,15 @@
+export const popularProviders = [
+  "opencode-go",
+  "opencode",
+  "anthropic",
+  "openai",
+  "google",
+  "openrouter",
+  "deepseek",
+  "groq",
+  "togetherai",
+  "mistral",
+  "nvidia",
+  "github-copilot",
+  "vercel",
+]

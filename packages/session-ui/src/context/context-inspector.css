@@ -1,0 +1,129 @@
+.openforge-context-inspector {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 480px;
+  padding: 18px;
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid var(--v2-border-border-base);
+  background: var(--v2-background-bg-base);
+  color: var(--v2-text-text-base);
+  box-shadow: var(--v2-elevation-overlay, 0 10px 25px -5px rgba(0, 0, 0, 0.3));
+  font-family: var(--font-family-sans);
+}
+
+.openforge-inspector-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.5px solid var(--v2-border-border-base);
+  padding-bottom: 10px;
+}
+
+.openforge-inspector-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--v2-text-text-base);
+}
+
+.openforge-inspector-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.openforge-inspector-section-title {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--v2-text-text-muted);
+}
+
+.openforge-inspector-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.openforge-inspector-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: var(--v2-background-bg-layer-02);
+  border: 0.5px solid var(--v2-border-border-base);
+}
+
+.openforge-inspector-stat-label {
+  font-size: 10px;
+  color: var(--v2-text-text-muted);
+}
+
+.openforge-inspector-stat-value {
+  font-size: 12px;
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+  color: var(--v2-text-text-base);
+}
+
+.openforge-inspector-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--v2-background-bg-layer-03);
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.openforge-inspector-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  background: var(--v2-text-text-muted);
+  transition: width 200ms ease;
+}
+
+.openforge-inspector-note {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--v2-text-text-muted);
+  padding: 8px 10px;
+  border-radius: 4px;
+  background: var(--v2-background-bg-layer-02);
+  border: 0.5px solid var(--v2-border-border-base);
+}
+
+.openforge-inspector-security {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--v2-text-text-muted);
+}
+
+@media (max-width: 480px) {
+  .openforge-context-inspector {
+    padding: 12px;
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+
+  .openforge-inspector-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .openforge-inspector-bar-fill {
+    transition: none !important;
+  }
+}
+
+:root[data-motion="reduce"] .openforge-inspector-bar-fill {
+  transition: none !important;
+}

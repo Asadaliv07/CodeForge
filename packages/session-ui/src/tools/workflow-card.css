@@ -1,0 +1,153 @@
+.openforge-workflow-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid var(--v2-border-border-base);
+  background: var(--v2-background-bg-layer-01);
+  color: var(--v2-text-text-base);
+  font-family: var(--font-family-sans);
+  box-shadow: var(--v2-elevation-raised);
+}
+
+.openforge-workflow-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.openforge-workflow-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.openforge-workflow-id {
+  font-family: var(--font-family-mono, monospace);
+  font-size: 11px;
+  color: var(--v2-text-text-muted);
+}
+
+.openforge-workflow-pipeline {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: var(--v2-background-bg-base);
+  border: 0.5px solid var(--v2-border-border-base);
+  overflow-x: auto;
+}
+
+.openforge-workflow-stage {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--v2-text-text-muted);
+  white-space: nowrap;
+}
+
+.openforge-workflow-stage[data-active="true"] {
+  color: var(--v2-text-text-base);
+  font-weight: 600;
+}
+
+.openforge-workflow-stage[data-completed="true"] {
+  color: var(--v2-state-fg-success);
+}
+
+.openforge-workflow-stage-separator {
+  color: var(--v2-border-border-base);
+  font-size: 10px;
+  margin: 0 4px;
+}
+
+.openforge-workflow-tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.openforge-workflow-task-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  background: var(--v2-background-bg-base);
+  border: 0.5px solid var(--v2-border-border-base);
+  font-size: 12px;
+}
+
+.openforge-workflow-task-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.openforge-workflow-task-index {
+  color: var(--v2-text-text-muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.openforge-workflow-task-title {
+  color: var(--v2-text-text-base);
+  font-weight: 450;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.openforge-workflow-callout {
+  padding: 8px 12px;
+  border-radius: 4px;
+  background: var(--v2-state-bg-info, var(--v2-background-bg-base));
+  border: 0.5px solid var(--v2-border-border-focus);
+  color: var(--v2-text-text-base);
+  font-size: 11.5px;
+  line-height: 1.4;
+}
+
+@media (max-width: 640px) {
+  .openforge-workflow-card {
+    padding: 10px 12px;
+  }
+
+  .openforge-workflow-pipeline {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding: 4px 6px;
+  }
+
+  .openforge-workflow-task-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .openforge-workflow-card,
+  .openforge-workflow-card * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:root[data-motion="reduce"] .openforge-workflow-card,
+:root[data-motion="reduce"] .openforge-workflow-card * {
+  animation: none !important;
+  transition: none !important;
+}

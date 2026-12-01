@@ -1,0 +1,3558 @@
+{
+  "totalQueries": 122,
+  "categories": [
+    {
+      "category": "exact_symbol",
+      "queryCount": 10,
+      "recallAt1": 95,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 1,
+      "hitRateAt1": 100,
+      "hitRateAt5": 100,
+      "precisionAt5": 22,
+      "precisionAt10": 11,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "function_lookup",
+      "queryCount": 10,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 1,
+      "hitRateAt1": 100,
+      "hitRateAt5": 100,
+      "precisionAt5": 20,
+      "precisionAt10": 10,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "class_lookup",
+      "queryCount": 10,
+      "recallAt1": 95,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 1,
+      "hitRateAt1": 100,
+      "hitRateAt5": 100,
+      "precisionAt5": 22,
+      "precisionAt10": 11,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "file_path",
+      "queryCount": 10,
+      "recallAt1": 90,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.95,
+      "hitRateAt1": 90,
+      "hitRateAt5": 100,
+      "precisionAt5": 20,
+      "precisionAt10": 10,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "error_message",
+      "queryCount": 10,
+      "recallAt1": 55,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.775,
+      "hitRateAt1": 60,
+      "hitRateAt5": 100,
+      "precisionAt5": 30,
+      "precisionAt10": 17,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "bug_investigation",
+      "queryCount": 10,
+      "recallAt1": 65,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.9,
+      "hitRateAt1": 80,
+      "hitRateAt5": 100,
+      "precisionAt5": 38,
+      "precisionAt10": 25,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "architecture",
+      "queryCount": 8,
+      "recallAt1": 43.8,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.792,
+      "hitRateAt1": 62.5,
+      "hitRateAt5": 100,
+      "precisionAt5": 42.5,
+      "precisionAt10": 26.3,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "dependency",
+      "queryCount": 8,
+      "recallAt1": 18.8,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.573,
+      "hitRateAt1": 25,
+      "hitRateAt5": 100,
+      "precisionAt5": 27.5,
+      "precisionAt10": 13.7,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "test_discovery",
+      "queryCount": 8,
+      "recallAt1": 12.5,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.39,
+      "hitRateAt1": 12.5,
+      "hitRateAt5": 100,
+      "precisionAt5": 20,
+      "precisionAt10": 10,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "configuration",
+      "queryCount": 6,
+      "recallAt1": 83.3,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.889,
+      "hitRateAt1": 83.3,
+      "hitRateAt5": 100,
+      "precisionAt5": 30,
+      "precisionAt10": 16.7,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "cross_package",
+      "queryCount": 6,
+      "recallAt1": 41.7,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.806,
+      "hitRateAt1": 66.7,
+      "hitRateAt5": 100,
+      "precisionAt5": 30,
+      "precisionAt10": 25,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "conceptual",
+      "queryCount": 6,
+      "recallAt1": 66.7,
+      "recallAt5": 91.7,
+      "recallAt10": 100,
+      "mrr": 0.889,
+      "hitRateAt1": 83.3,
+      "hitRateAt5": 100,
+      "precisionAt5": 33.3,
+      "precisionAt10": 20,
+      "targetCoverageAt5": 91.7,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "ambiguous",
+      "queryCount": 5,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.867,
+      "hitRateAt1": 80,
+      "hitRateAt5": 100,
+      "precisionAt5": 32,
+      "precisionAt10": 20,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "misspellings",
+      "queryCount": 5,
+      "recallAt1": 30,
+      "recallAt5": 80,
+      "recallAt10": 80,
+      "mrr": 0.6,
+      "hitRateAt1": 40,
+      "hitRateAt5": 80,
+      "precisionAt5": 24,
+      "precisionAt10": 14,
+      "targetCoverageAt5": 80,
+      "targetCoverageAt10": 80
+    },
+    {
+      "category": "identifier",
+      "queryCount": 5,
+      "recallAt1": 70,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 1,
+      "hitRateAt1": 100,
+      "hitRateAt5": 100,
+      "precisionAt5": 32,
+      "precisionAt10": 16,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    },
+    {
+      "category": "multiple_targets",
+      "queryCount": 5,
+      "recallAt1": 40,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "mrr": 0.9,
+      "hitRateAt1": 80,
+      "hitRateAt5": 100,
+      "precisionAt5": 48,
+      "precisionAt10": 36,
+      "targetCoverageAt5": 100,
+      "targetCoverageAt10": 100
+    }
+  ],
+  "overall": {
+    "category": "OVERALL",
+    "queryCount": 122,
+    "recallAt1": 63.1,
+    "recallAt5": 98.8,
+    "recallAt10": 99.2,
+    "mrr": 0.841,
+    "hitRateAt1": 73.8,
+    "hitRateAt5": 99.2,
+    "precisionAt5": 28.5,
+    "precisionAt10": 16.7,
+    "targetCoverageAt5": 98.8,
+    "targetCoverageAt10": 99.2
+  },
+  "executionTimeMs": 124,
+  "queryResults": [
+    {
+      "index": 0,
+      "query": "AuthService",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/auth/auth-service.ts", "AuthService"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "AuthService"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "query": "validateToken",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/auth/token-manager.ts", "validateToken"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "query": "PaymentGateway",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/payments/payment-gateway.ts", "PaymentGateway"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "query": "ConnectionPool",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/db/connection-pool.ts", "ConnectionPool"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "query": "UserRepository",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/users/user-repository.ts", "UserRepository"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "query": "EventBus",
+      "category": "exact_symbol",
+      "expectedTargets": ["packages/core/src/event-bus.ts", "EventBus"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "query": "formatErrorMessage",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/errors/error-handler.ts", "formatErrorMessage"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/errors/app-error.ts"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "query": "loadConfig",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/config/app-config.ts", "loadConfig"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "loadConfig"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "query": "generateToken",
+      "category": "exact_symbol",
+      "expectedTargets": ["src/auth/token-manager.ts", "generateToken"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "query": "ServiceRegistry",
+      "category": "exact_symbol",
+      "expectedTargets": ["packages/core/src/registry.ts", "ServiceRegistry"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/registry.ts",
+          "symbolName": "ServiceRegistry"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "query": "login",
+      "category": "function_lookup",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "login"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "query": "verifySession",
+      "category": "function_lookup",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "query": "processTransaction",
+      "category": "function_lookup",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "query": "refund",
+      "category": "function_lookup",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "refund"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "query": "acquireConnection",
+      "category": "function_lookup",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "acquireConnection"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "query": "releaseConnection",
+      "category": "function_lookup",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "releaseConnection"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "query": "hashString",
+      "category": "function_lookup",
+      "expectedTargets": ["src/utils/crypto.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/crypto.ts",
+          "symbolName": "hashString"
+        },
+        {
+          "filePath": "src/utils/logger.ts"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "query": "runMigrations",
+      "category": "function_lookup",
+      "expectedTargets": ["src/db/migrations.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/migrations.ts",
+          "symbolName": "runMigrations"
+        },
+        {
+          "filePath": "src/db/connection-pool.ts"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "query": "publish",
+      "category": "function_lookup",
+      "expectedTargets": ["packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "publish"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "query": "subscribe",
+      "category": "function_lookup",
+      "expectedTargets": ["packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "subscribe"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "packages/core/src/types.ts"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "query": "class AuthService",
+      "category": "class_lookup",
+      "expectedTargets": ["src/auth/auth-service.ts", "AuthService"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "AuthService"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "query": "class PaymentGateway",
+      "category": "class_lookup",
+      "expectedTargets": ["src/payments/payment-gateway.ts", "PaymentGateway"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "query": "class ConnectionPool",
+      "category": "class_lookup",
+      "expectedTargets": ["src/db/connection-pool.ts", "ConnectionPool"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "query": "class UserRepository",
+      "category": "class_lookup",
+      "expectedTargets": ["src/users/user-repository.ts", "UserRepository"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "query": "class EventBus",
+      "category": "class_lookup",
+      "expectedTargets": ["packages/core/src/event-bus.ts", "EventBus"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "query": "class AppError",
+      "category": "class_lookup",
+      "expectedTargets": ["src/errors/app-error.ts", "AppError"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "query": "class Logger",
+      "category": "class_lookup",
+      "expectedTargets": ["src/utils/logger.ts", "Logger"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "Logger"
+        },
+        {
+          "filePath": "test/utils/logger.test.ts"
+        },
+        {
+          "filePath": "src/utils/crypto.ts"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "query": "class ServiceRegistry",
+      "category": "class_lookup",
+      "expectedTargets": ["packages/core/src/registry.ts", "ServiceRegistry"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/registry.ts",
+          "symbolName": "ServiceRegistry"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "query": "class WebPortalApp",
+      "category": "class_lookup",
+      "expectedTargets": ["apps/web-portal/src/main.ts", "WebPortalApp"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "WebPortalApp"
+        },
+        {
+          "filePath": "apps/web-portal/test/main.test.ts"
+        },
+        {
+          "filePath": "@monorepo/core"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "query": "class BackgroundWorker",
+      "category": "class_lookup",
+      "expectedTargets": ["apps/worker-daemon/src/worker.js", "BackgroundWorker"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "BackgroundWorker"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "query": "src/auth/auth-service.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "query": "src/payments/payment-gateway.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "query": "src/db/connection-pool.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "query": "src/users/user-repository.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/users/user-repository.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "query": "src/config/app-config.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "query": "packages/core/src/event-bus.ts",
+      "category": "file_path",
+      "expectedTargets": ["packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "packages/core/src/types.ts"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "query": "packages/ui/src/button.tsx",
+      "category": "file_path",
+      "expectedTargets": ["packages/ui/src/button.tsx"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/ui/src/button.tsx",
+          "symbolName": "Button"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "query": "apps/web-portal/src/main.ts",
+      "category": "file_path",
+      "expectedTargets": ["apps/web-portal/src/main.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/web-portal/test/main.test.ts"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts"
+        },
+        {
+          "filePath": "packages/core/package.json"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "query": "src/errors/error-handler.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/error-handler.ts"
+        },
+        {
+          "filePath": "src/errors/app-error.ts"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "query": "src/utils/logger.ts",
+      "category": "file_path",
+      "expectedTargets": ["src/utils/logger.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "Logger"
+        },
+        {
+          "filePath": "test/utils/logger.test.ts"
+        },
+        {
+          "filePath": "src/utils/crypto.ts"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "query": "Pool exhausted",
+      "category": "error_message",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "query": "Invalid transaction amount: must be positive",
+      "category": "error_message",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "Transaction"
+        },
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "amountCents"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "query": "Internal Server Error",
+      "category": "error_message",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "query": "AppError",
+      "category": "error_message",
+      "expectedTargets": ["src/errors/app-error.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "query": "error code statusCode",
+      "category": "error_message",
+      "expectedTargets": ["src/errors/app-error.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "query": "Unhandled error formatErrorMessage",
+      "category": "error_message",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "query": "Logger error msg",
+      "category": "error_message",
+      "expectedTargets": ["src/utils/logger.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "Logger"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "query": "transaction status failed",
+      "category": "error_message",
+      "expectedTargets": ["src/payments/transaction.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "status"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "query": "passwordHash mismatch",
+      "category": "error_message",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 4,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.25,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "passwordHash"
+        },
+        {
+          "filePath": "src/utils/crypto.ts",
+          "symbolName": "hashString"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "query": "session verification failure",
+      "category": "error_message",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/auth/token-manager.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "query": "Why does login return null when password is correct?",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/users/user-repository.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "login"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "query": "Investigate database connection pool exhaustion leak",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "query": "Why is transaction amount validation throwing error?",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "Transaction"
+        },
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "query": "Fix session token validation returning false",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/auth/token-manager.ts", "src/auth/auth-service.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "query": "Debug user lookup returning undefined for valid username",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/users/user-repository.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "username"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "query": "Why does refund fail for transaction id?",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "id"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "refund"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "id"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "query": "Investigate unhandled AppError formatting",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/errors/error-handler.ts", "src/errors/app-error.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "AppConfig"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "query": "Troubleshoot connection pool acquire failure",
+      "category": "bug_investigation",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "query": "Fix EventBus listener not receiving published event",
+      "category": "bug_investigation",
+      "expectedTargets": ["packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx",
+          "symbolName": "NotificationBadge"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "query": "Debug ServiceRegistry missing registered service",
+      "category": "bug_investigation",
+      "expectedTargets": ["packages/core/src/registry.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/registry.ts",
+          "symbolName": "ServiceRegistry"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "packages/core/src/registry.ts",
+          "symbolName": "services"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "query": "Where is user authentication and session management handled?",
+      "category": "architecture",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/auth/token-manager.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "query": "How are database connections pooled and managed?",
+      "category": "architecture",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "databaseUrl"
+        },
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "acquireConnection"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "query": "What is the payment gateway transaction flow?",
+      "category": "architecture",
+      "expectedTargets": ["src/payments/payment-gateway.ts", "src/payments/transaction.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "Transaction"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "query": "How is application configuration structured and loaded?",
+      "category": "architecture",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "loadConfig"
+        },
+        {
+          "filePath": "README.md"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "query": "Where is the central cross-package event bus defined?",
+      "category": "architecture",
+      "expectedTargets": ["packages/core/src/event-bus.ts", "packages/core/src/index.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "bus"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "query": "How are user entities modeled and persisted in repository?",
+      "category": "architecture",
+      "expectedTargets": ["src/users/user-model.ts", "src/users/user-repository.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "query": "Where is central error hierarchy and formatting defined?",
+      "category": "architecture",
+      "expectedTargets": ["src/errors/app-error.ts", "src/errors/error-handler.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "query": "How is service dependency resolution handled in core?",
+      "category": "architecture",
+      "expectedTargets": ["packages/core/src/registry.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/types.ts",
+          "symbolName": "CoreEvent"
+        },
+        {
+          "filePath": "packages/core/src/registry.ts",
+          "symbolName": "ServiceRegistry"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "publish"
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "query": "Which module imports validateToken from token-manager?",
+      "category": "dependency",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "query": "What files import UserRepository?",
+      "category": "dependency",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/index.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "query": "Which files consume transaction interface?",
+      "category": "dependency",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "Transaction"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "refund"
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "query": "Where is EventBus imported across monorepo apps?",
+      "category": "dependency",
+      "expectedTargets": ["apps/web-portal/src/main.ts", "apps/worker-daemon/src/worker.js"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "bus"
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "query": "What imports Button from @monorepo/ui?",
+      "category": "dependency",
+      "expectedTargets": ["apps/web-portal/src/main.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 4,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.25,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/ui/src/button.tsx",
+          "symbolName": "Button"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx"
+        },
+        {
+          "filePath": "packages/ui/src/theme.js"
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "query": "Who calls formatErrorMessage?",
+      "category": "dependency",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        },
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "query": "What depends on app-error.ts?",
+      "category": "dependency",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts"
+        },
+        {
+          "filePath": "package.json"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts"
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "query": "Which entrypoint exports connection pool?",
+      "category": "dependency",
+      "expectedTargets": ["src/index.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "src/index.ts"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "query": "Find tests for AuthService",
+      "category": "test_discovery",
+      "expectedTargets": ["test/auth/auth-service.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 4,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.25,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "AuthService"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "query": "Find tests for UserRepository",
+      "category": "test_discovery",
+      "expectedTargets": ["test/users/user-repository.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 5,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.2,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "query": "Find tests for PaymentGateway",
+      "category": "test_discovery",
+      "expectedTargets": ["test/payments/payment-gateway.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 4,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.25,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "query": "Find tests for ConnectionPool",
+      "category": "test_discovery",
+      "expectedTargets": ["test/db/connection-pool.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 4,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.25,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "query": "Find tests for Logger utility",
+      "category": "test_discovery",
+      "expectedTargets": ["test/utils/logger.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "Logger"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "test/utils/logger.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "query": "Find tests for WebPortalApp",
+      "category": "test_discovery",
+      "expectedTargets": ["apps/web-portal/test/main.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "WebPortalApp"
+        },
+        {
+          "filePath": "apps/web-portal/test/main.test.ts"
+        },
+        {
+          "filePath": "apps/web-portal/package.json"
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "query": "Find authentication unit tests",
+      "category": "test_discovery",
+      "expectedTargets": ["test/auth/auth-service.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "query": "Find payment processing test cases",
+      "category": "test_discovery",
+      "expectedTargets": ["test/payments/payment-gateway.test.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "src/index.ts"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "query": "Where is databaseUrl configured?",
+      "category": "configuration",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "databaseUrl"
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "query": "Find server port configuration",
+      "category": "configuration",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "port"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findByUsername"
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "query": "Find tsconfig target and module settings",
+      "category": "configuration",
+      "expectedTargets": ["tsconfig.json"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "tsconfig.json"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findByUsername"
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "query": "Find package.json build and test scripts",
+      "category": "configuration",
+      "expectedTargets": ["package.json"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "package.json"
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "query": "Where is environment set to test?",
+      "category": "configuration",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "environment"
+        },
+        {
+          "filePath": "src/users/user-repository.ts"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "query": "Where are monorepo workspaces declared?",
+      "category": "configuration",
+      "expectedTargets": ["package.json"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "package.json"
+        },
+        {
+          "filePath": "apps/web-portal/package.json"
+        },
+        {
+          "filePath": "packages/ui/package.json"
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "query": "EventBus published in web-portal app",
+      "category": "cross_package",
+      "expectedTargets": ["apps/web-portal/src/main.ts", "packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "WebPortalApp"
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "query": "Button component rendered in portal",
+      "category": "cross_package",
+      "expectedTargets": ["apps/web-portal/src/main.ts", "packages/ui/src/button.tsx"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/ui/src/button.tsx",
+          "symbolName": "Button"
+        },
+        {
+          "filePath": "apps/web-portal/src/main.ts",
+          "symbolName": "WebPortalApp"
+        },
+        {
+          "filePath": "apps/web-portal/package.json"
+        }
+      ]
+    },
+    {
+      "index": 92,
+      "query": "EventBus used in worker-daemon",
+      "category": "cross_package",
+      "expectedTargets": ["apps/worker-daemon/src/worker.js", "packages/core/src/event-bus.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx",
+          "symbolName": "NotificationBadge"
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "query": "NotificationBadge consuming EventBus",
+      "category": "cross_package",
+      "expectedTargets": ["packages/ui/src/notification-badge.tsx"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx",
+          "symbolName": "NotificationBadge"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "query": "@monorepo/core imports in worker daemon",
+      "category": "cross_package",
+      "expectedTargets": ["apps/worker-daemon/src/worker.js"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "BackgroundWorker"
+        },
+        {
+          "filePath": "packages/core/src/types.ts",
+          "symbolName": "CoreEvent"
+        },
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "publish"
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "query": "theme.js exported in ui package",
+      "category": "cross_package",
+      "expectedTargets": ["packages/ui/src/theme.js"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/ui/src/button.tsx"
+        },
+        {
+          "filePath": "packages/ui/src/notification-badge.tsx"
+        },
+        {
+          "filePath": "packages/ui/src/theme.js"
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "query": "Where is user login credential authentication handled?",
+      "category": "conceptual",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/auth/token-manager.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 50,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "login"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "query": "Find code that charges orders or handles payments",
+      "category": "conceptual",
+      "expectedTargets": ["src/payments/payment-gateway.ts", "src/payments/transaction.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "orderId"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "query": "Where are database connections acquired and pooled?",
+      "category": "conceptual",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "databaseUrl"
+        },
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "acquireConnection"
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "query": "Find logic that converts errors into user-friendly messages",
+      "category": "conceptual",
+      "expectedTargets": ["src/errors/error-handler.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "query": "Where are session tokens generated with Bearer prefix?",
+      "category": "conceptual",
+      "expectedTargets": ["src/auth/token-manager.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "query": "Find helper functions that hash strings or passwords",
+      "category": "conceptual",
+      "expectedTargets": ["src/utils/crypto.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/crypto.ts",
+          "symbolName": "hashString"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "passwordHash"
+        },
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "findById"
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "query": "token",
+      "category": "ambiguous",
+      "expectedTargets": ["src/auth/token-manager.ts", "src/auth/auth-service.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts"
+        },
+        {
+          "filePath": "test/auth/auth-service.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "query": "user",
+      "category": "ambiguous",
+      "expectedTargets": ["src/users/user-model.ts", "src/users/user-repository.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "query": "pool",
+      "category": "ambiguous",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 3,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.3333333333333333,
+      "retrievedTop3": [
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        },
+        {
+          "filePath": "src/db/connection-pool.ts"
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "query": "event",
+      "category": "ambiguous",
+      "expectedTargets": ["packages/core/src/event-bus.ts", "packages/core/src/types.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "packages/core/src/event-bus.ts",
+          "symbolName": "EventBus"
+        },
+        {
+          "filePath": "packages/core/src/index.ts"
+        },
+        {
+          "filePath": "apps/worker-daemon/src/worker.js",
+          "symbolName": "EventBus"
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "query": "config",
+      "category": "ambiguous",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts"
+        },
+        {
+          "filePath": "package.json"
+        },
+        {
+          "filePath": "tsconfig.json"
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "query": "Athenticate user login",
+      "category": "misspellings",
+      "expectedTargets": ["src/auth/auth-service.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "login"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "query": "paymnt geteway",
+      "category": "misspellings",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 0,
+      "rankingPosition": -1,
+      "isHitAt1": false,
+      "isHitAt5": false,
+      "recallAt1": 0,
+      "recallAt5": 0,
+      "recallAt10": 0,
+      "reciprocalRank": 0,
+      "retrievedTop3": []
+    },
+    {
+      "index": 109,
+      "query": "conection pool",
+      "category": "misspellings",
+      "expectedTargets": ["src/db/connection-pool.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        },
+        {
+          "filePath": "src/index.ts"
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "query": "tarnsaction orderId",
+      "category": "misspellings",
+      "expectedTargets": ["src/payments/transaction.ts", "src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "processTransaction"
+        },
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "orderId"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "query": "valdate token session",
+      "category": "misspellings",
+      "expectedTargets": ["src/auth/token-manager.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "query": "amountCents",
+      "category": "identifier",
+      "expectedTargets": ["src/payments/transaction.ts", "src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "amountCents"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts"
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "query": "passwordHash",
+      "category": "identifier",
+      "expectedTargets": ["src/users/user-model.ts", "src/auth/auth-service.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "passwordHash"
+        },
+        {
+          "filePath": "test/users/user-repository.test.ts"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts"
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "query": "databaseUrl",
+      "category": "identifier",
+      "expectedTargets": ["src/config/app-config.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/config/app-config.ts",
+          "symbolName": "databaseUrl"
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "query": "orderId",
+      "category": "identifier",
+      "expectedTargets": ["src/payments/transaction.ts", "src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "orderId"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts"
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "query": "statusCode",
+      "category": "identifier",
+      "expectedTargets": ["src/errors/app-error.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 1,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 100,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/errors/app-error.ts"
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "query": "authentication and token validation",
+      "category": "multiple_targets",
+      "expectedTargets": ["src/auth/auth-service.ts", "src/auth/token-manager.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "verifySession"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "generateToken"
+        },
+        {
+          "filePath": "src/auth/token-manager.ts",
+          "symbolName": "validateToken"
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "query": "payment transaction and gateway",
+      "category": "multiple_targets",
+      "expectedTargets": ["src/payments/payment-gateway.ts", "src/payments/transaction.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/payments/transaction.ts",
+          "symbolName": "Transaction"
+        },
+        {
+          "filePath": "src/payments/payment-gateway.ts",
+          "symbolName": "PaymentGateway"
+        },
+        {
+          "filePath": "test/payments/payment-gateway.test.ts"
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "query": "user model and repository",
+      "category": "multiple_targets",
+      "expectedTargets": ["src/users/user-model.ts", "src/users/user-repository.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/users/user-repository.ts",
+          "symbolName": "UserRepository"
+        },
+        {
+          "filePath": "src/users/user-model.ts",
+          "symbolName": "User"
+        },
+        {
+          "filePath": "src/auth/auth-service.ts",
+          "symbolName": "constructor"
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "query": "error classes and formatters",
+      "category": "multiple_targets",
+      "expectedTargets": ["src/errors/app-error.ts", "src/errors/error-handler.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 2,
+      "isHitAt1": false,
+      "isHitAt5": true,
+      "recallAt1": 0,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 0.5,
+      "retrievedTop3": [
+        {
+          "filePath": "src/utils/logger.ts",
+          "symbolName": "error"
+        },
+        {
+          "filePath": "src/errors/app-error.ts",
+          "symbolName": "AppError"
+        },
+        {
+          "filePath": "src/errors/error-handler.ts",
+          "symbolName": "formatErrorMessage"
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "query": "database connection and migrations",
+      "category": "multiple_targets",
+      "expectedTargets": ["src/db/connection-pool.ts", "src/db/migrations.ts"],
+      "relevantTargetCount": 2,
+      "retrievedRelevantTargetCount": 2,
+      "rankingPosition": 1,
+      "isHitAt1": true,
+      "isHitAt5": true,
+      "recallAt1": 50,
+      "recallAt5": 100,
+      "recallAt10": 100,
+      "reciprocalRank": 1,
+      "retrievedTop3": [
+        {
+          "filePath": "src/db/migrations.ts",
+          "symbolName": "runMigrations"
+        },
+        {
+          "filePath": "src/db/connection-pool.ts",
+          "symbolName": "ConnectionPool"
+        },
+        {
+          "filePath": "test/db/connection-pool.test.ts"
+        }
+      ]
+    }
+  ],
+  "failedQueries": [
+    {
+      "index": 108,
+      "query": "paymnt geteway",
+      "category": "misspellings",
+      "expectedTargets": ["src/payments/payment-gateway.ts"],
+      "relevantTargetCount": 1,
+      "retrievedRelevantTargetCount": 0,
+      "rankingPosition": -1,
+      "isHitAt1": false,
+      "isHitAt5": false,
+      "recallAt1": 0,
+      "recallAt5": 0,
+      "recallAt10": 0,
+      "reciprocalRank": 0,
+      "retrievedTop3": []
+    }
+  ]
+}

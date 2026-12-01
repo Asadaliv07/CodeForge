@@ -1,0 +1,9 @@
+# Phase 9: Release Blocker Register (Updated)
+
+| ID | Description | Severity | Affected Subsystem | Evidence / Resolution | Status |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **BLK-01** | `resolveDefaultUpstreamRoot()` contained hardcoded developer path and lacked `process.resourcesPath` packaged-app resolution. | **HIGH** | `packages/codeforge-openclaw/src/index.ts` | Removed hardcoded user path; added `process.resourcesPath`, `import.meta.dirname`, `CODEFORGE_OPENCLAW_ROOT`, and `process.cwd()` resolution. | **CLOSED** |
+| **BLK-02** | Cross-platform assumptions (`process.env.HOME` instead of `os.homedir()`, POSIX `pnpm` on Windows). | **HIGH** | `detector.ts`, `installer.ts`, `backup-manager.ts`, `memory-bridge.ts`, `update-manager.ts` | Replaced `HOME` with `os.homedir()`, added `pnpm.cmd` on `win32`, used `dirname()` in `installer.ts`. | **CLOSED** |
+| **BLK-03** | Live external LLM inference and end-to-end agent tool execution with real provider API keys. | **HIGH** | `provider-validator.ts`, `agent-bridge.ts`, `unified-orchestrator.ts` | Checked environment (`ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY` -> `ENV_KEYS: []`). No live keys available; never fabricated. | **BLOCKED (External Credentials)** |
+| **BLK-04** | Separate clean-machine VM installation testing on Windows x64, Linux x64, macOS Intel, and macOS Apple Silicon. | **HIGH** | `packages/desktop` | Local isolated temp environments verified on `Darwin arm64`; separate clean-machine VMs unavailable in this session. | **OPEN (External VMs)** |
+| **BLK-05** | Fresh-install & repeated-startup validation on a real file-backed SQLite database (not `:memory:`). | **MEDIUM** | `packages/server/src/handlers/openclaw.ts` | Verified in `packages/server/test/openclaw-file-db.test.ts`; caught and fixed `openclaw.unified.delegations` `Schema.Unknown` JSON encoding bug. | **CLOSED** |

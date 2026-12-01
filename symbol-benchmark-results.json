@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-11-19T15:33:03.707Z",
+  "system": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpus": 10,
+    "totalMemoryMb": 16384
+  },
+  "benchmarks": [
+    {
+      "configName": "Small Source Project (~10 files)",
+      "filesParsed": 10,
+      "symbolsExtracted": 70,
+      "importsExtracted": 10,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 12.5,
+      "memoryDeltaMb": 3.66,
+      "peakRssMb": 69.92
+    },
+    {
+      "configName": "Medium Source Project (~50 files)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 14.7,
+      "memoryDeltaMb": 6.55,
+      "peakRssMb": 76.74
+    },
+    {
+      "configName": "Large Source Project (~250 files)",
+      "filesParsed": 250,
+      "symbolsExtracted": 2000,
+      "importsExtracted": 0,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 32.46,
+      "memoryDeltaMb": 19.09,
+      "peakRssMb": 96.05
+    },
+    {
+      "configName": "Multi-Package Workspace (20 packages)",
+      "filesParsed": 20,
+      "symbolsExtracted": 80,
+      "importsExtracted": 0,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 1.07,
+      "memoryDeltaMb": 0.47,
+      "peakRssMb": 97.78
+    },
+    {
+      "configName": "Cold Analysis (Medium Project)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 5.96,
+      "memoryDeltaMb": 2.66,
+      "peakRssMb": 100.45
+    },
+    {
+      "configName": "Warm Analysis & Queries (Medium Project, 100 queries)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 0,
+      "parseFailures": 0,
+      "wallClockMs": 2.88,
+      "memoryDeltaMb": 0.14,
+      "peakRssMb": 100.59
+    }
+  ]
+}

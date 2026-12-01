@@ -1,0 +1,46 @@
+/* Centralized motion, geometry, and layering design tokens for CodeForge */
+:root {
+  --cf-duration-instant: 80ms;
+  --cf-duration-fast: 140ms;
+  --cf-duration-base: 200ms;
+  --cf-duration-slow: 280ms;
+
+  --cf-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --cf-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --cf-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --cf-radius-xs: 4px;
+  --cf-radius-sm: 6px;
+  --cf-radius-md: 8px;
+  --cf-radius-lg: 10px;
+  --cf-radius-xl: 12px;
+
+  --cf-shell-inset: 8px;
+  --cf-panel-gap: 8px;
+  --cf-header-height: 44px;
+
+  --cf-z-base: 0;
+  --cf-z-sticky: 20;
+  --cf-z-header: 30;
+  --cf-z-composer: 70;
+  --cf-z-popover: 80;
+  --cf-z-modal: 100;
+  --cf-z-toast: 120;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --cf-duration-instant: 0ms;
+    --cf-duration-fast: 0ms;
+    --cf-duration-base: 0ms;
+    --cf-duration-slow: 0ms;
+  }
+}
+
+:root[data-motion="reduce"] {
+  --cf-duration-instant: 0ms;
+  --cf-duration-fast: 0ms;
+  --cf-duration-base: 0ms;
+  --cf-duration-slow: 0ms;
+}
+

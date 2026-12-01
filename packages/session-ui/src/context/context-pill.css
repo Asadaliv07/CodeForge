@@ -1,0 +1,90 @@
+.openforge-context-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: var(--radius-xs, 4px);
+  border: 0.5px solid var(--v2-border-border-base);
+  background: var(--v2-background-bg-layer-02);
+  color: var(--v2-text-text-muted);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.02px;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease;
+  white-space: nowrap;
+}
+
+.openforge-context-pill:hover {
+  background: var(--v2-background-bg-layer-03);
+  border-color: var(--v2-border-border-focus);
+  color: var(--v2-text-text-base);
+}
+
+.openforge-context-pill:focus-visible {
+  outline: 2px solid var(--v2-border-border-focus);
+  outline-offset: 1px;
+}
+
+.openforge-context-pill-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--v2-icon-icon-muted);
+}
+
+.openforge-context-pill:hover .openforge-context-pill-icon {
+  color: var(--v2-icon-icon-base);
+}
+
+.openforge-context-meter-track {
+  display: inline-block;
+  width: 28px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--v2-background-bg-layer-03);
+  overflow: hidden;
+  vertical-align: middle;
+}
+
+.openforge-context-meter-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--v2-text-text-muted);
+  transition: width 200ms ease;
+}
+
+.openforge-context-pill[data-constrained="true"] .openforge-context-meter-fill {
+  background: var(--v2-state-fg-danger);
+}
+
+@media (max-width: 480px) {
+  .openforge-context-pill {
+    padding: 0 4px;
+    gap: 3px;
+  }
+
+  .openforge-context-meter-track {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .openforge-context-pill,
+  .openforge-context-meter-fill {
+    transition: none !important;
+  }
+}
+
+:root[data-motion="reduce"] .openforge-context-pill,
+:root[data-motion="reduce"] .openforge-context-meter-fill {
+  transition: none !important;
+}

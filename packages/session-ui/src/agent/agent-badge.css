@@ -1,0 +1,107 @@
+.openforge-agent-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 18px;
+  padding: 0 6px;
+  border-radius: var(--radius-xs, 4px);
+  border: 0.5px solid var(--v2-border-border-base);
+  background: var(--v2-background-bg-layer-02);
+  color: var(--v2-text-text-base);
+  font-size: 11px;
+  font-weight: 530;
+  line-height: 1;
+  letter-spacing: 0.02px;
+  user-select: none;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.openforge-agent-badge[data-size="compact"] {
+  height: 16px;
+  padding: 0 4px;
+  gap: 3px;
+  font-size: 10.5px;
+}
+
+.openforge-agent-badge[data-size="large"] {
+  height: 22px;
+  padding: 0 8px;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.openforge-agent-badge[data-role="architect"] {
+  border-color: var(--v2-border-border-base);
+}
+
+.openforge-agent-badge[data-role="developer"] {
+  border-color: var(--v2-border-border-base);
+}
+
+.openforge-agent-badge[data-role="debugger"] {
+  border-color: var(--v2-state-border-danger);
+  background: var(--v2-state-bg-danger);
+  color: var(--v2-state-fg-danger);
+}
+
+.openforge-agent-badge[data-role="reviewer"] {
+  border-color: var(--v2-border-border-base);
+}
+
+.openforge-agent-badge[data-role="tester"] {
+  border-color: var(--v2-border-border-base);
+}
+
+.openforge-agent-badge-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--v2-icon-icon-muted);
+}
+
+.openforge-agent-badge[data-role="debugger"] .openforge-agent-badge-icon {
+  color: var(--v2-state-fg-danger);
+}
+
+.openforge-agent-badge-name {
+  font-weight: 530;
+}
+
+.openforge-agent-badge-role {
+  color: var(--v2-text-text-muted);
+  font-weight: 400;
+  font-size: 9.5px;
+  letter-spacing: normal;
+}
+
+.openforge-agent-badge-status {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 2px;
+  flex-shrink: 0;
+}
+
+.openforge-agent-badge[data-status="failed"] {
+  border-color: var(--v2-state-border-danger);
+  color: var(--v2-state-fg-danger);
+}
+
+.openforge-agent-badge[data-status="completed"] .openforge-agent-badge-status {
+  color: var(--v2-state-fg-success);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .openforge-agent-badge,
+  .openforge-agent-badge * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:root[data-motion="reduce"] .openforge-agent-badge,
+:root[data-motion="reduce"] .openforge-agent-badge * {
+  animation: none !important;
+  transition: none !important;
+}

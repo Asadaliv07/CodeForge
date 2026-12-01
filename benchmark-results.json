@@ -1,0 +1,78 @@
+{
+  "timestamp": "2026-11-19T14:52:43.095Z",
+  "system": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpus": 10,
+    "totalMemoryMb": 16384
+  },
+  "benchmarks": [
+    {
+      "configName": "Small Single-Package (~10 files)",
+      "fileCount": 10,
+      "directoryCount": 3,
+      "packageCount": 1,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 6.92,
+      "internalDurationMs": 7,
+      "memoryDeltaMb": 0.16,
+      "peakRssMb": 34.42
+    },
+    {
+      "configName": "Medium Project (~500 files)",
+      "fileCount": 504,
+      "directoryCount": 28,
+      "packageCount": 1,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 15.81,
+      "internalDurationMs": 16,
+      "memoryDeltaMb": 0.95,
+      "peakRssMb": 35.38
+    },
+    {
+      "configName": "Large Project (>=5,000 files)",
+      "fileCount": 5003,
+      "directoryCount": 103,
+      "packageCount": 1,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 108.84,
+      "internalDurationMs": 109,
+      "memoryDeltaMb": 4.8,
+      "peakRssMb": 40.17
+    },
+    {
+      "configName": "Multi-Package Workspace (52 packages)",
+      "fileCount": 107,
+      "directoryCount": 106,
+      "packageCount": 53,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 15.69,
+      "internalDurationMs": 15,
+      "memoryDeltaMb": 0.42,
+      "peakRssMb": 40.59
+    },
+    {
+      "configName": "Cold-Cache Scan (Medium Project)",
+      "fileCount": 504,
+      "directoryCount": 28,
+      "packageCount": 1,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 14.77,
+      "internalDurationMs": 15,
+      "memoryDeltaMb": 0.78,
+      "peakRssMb": 41.38
+    },
+    {
+      "configName": "Warm-Cache Scan (Medium Project)",
+      "fileCount": 504,
+      "directoryCount": 28,
+      "packageCount": 1,
+      "primaryLanguage": "TypeScript",
+      "wallClockMs": 0.51,
+      "internalDurationMs": 15,
+      "memoryDeltaMb": 0,
+      "peakRssMb": 41.38
+    }
+  ],
+  "warmCacheSpeedupRatio": "29.0x"
+}

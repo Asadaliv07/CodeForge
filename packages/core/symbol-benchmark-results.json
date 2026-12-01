@@ -1,0 +1,77 @@
+{
+  "timestamp": "2026-11-20T00:07:55.200Z",
+  "system": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpus": 10,
+    "totalMemoryMb": 16384
+  },
+  "benchmarks": [
+    {
+      "configName": "Small Source Project (~10 files)",
+      "filesParsed": 10,
+      "symbolsExtracted": 70,
+      "importsExtracted": 10,
+      "exportsExtracted": 30,
+      "parseFailures": 0,
+      "wallClockMs": 12.64,
+      "memoryDeltaMb": 4.58,
+      "peakRssMb": 71.39
+    },
+    {
+      "configName": "Medium Source Project (~50 files)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 250,
+      "parseFailures": 0,
+      "wallClockMs": 15.4,
+      "memoryDeltaMb": 8.31,
+      "peakRssMb": 80.03
+    },
+    {
+      "configName": "Large Source Project (~250 files)",
+      "filesParsed": 250,
+      "symbolsExtracted": 2000,
+      "importsExtracted": 0,
+      "exportsExtracted": 750,
+      "parseFailures": 0,
+      "wallClockMs": 29.34,
+      "memoryDeltaMb": 15.83,
+      "peakRssMb": 96.41
+    },
+    {
+      "configName": "Multi-Package Workspace (20 packages)",
+      "filesParsed": 20,
+      "symbolsExtracted": 80,
+      "importsExtracted": 19,
+      "exportsExtracted": 40,
+      "parseFailures": 0,
+      "wallClockMs": 1.41,
+      "memoryDeltaMb": 0.47,
+      "peakRssMb": 98.41
+    },
+    {
+      "configName": "Cold Analysis (Medium Project)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 250,
+      "parseFailures": 0,
+      "wallClockMs": 5.65,
+      "memoryDeltaMb": 2.53,
+      "peakRssMb": 101
+    },
+    {
+      "configName": "Warm Analysis & Queries (Medium Project, 100 queries)",
+      "filesParsed": 50,
+      "symbolsExtracted": 550,
+      "importsExtracted": 100,
+      "exportsExtracted": 250,
+      "parseFailures": 0,
+      "wallClockMs": 2.22,
+      "memoryDeltaMb": 0.38,
+      "peakRssMb": 101.39
+    }
+  ]
+}

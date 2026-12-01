@@ -1,0 +1,130 @@
+[
+  {
+    "fixtureName": "Fixture A (Small)",
+    "fileCount": 23,
+    "coldIndexingMs": 35.9,
+    "warmIndexingMs": 3.5,
+    "incrementalModMs": 3.9,
+    "incrementalDelMs": 2.9,
+    "retrievalLatency": {
+      "meanMs": 0.58,
+      "p50Ms": 0.51,
+      "p95Ms": 0.77,
+      "p99Ms": 3.15,
+      "lexicalChannelMs": 0.17,
+      "symbolChannelMs": 0.23,
+      "structuralChannelMs": 0.28,
+      "hybridTotalMs": 0.58
+    },
+    "assemblyLatency": {
+      "prepMs": 0.25,
+      "estimationMs": 0.72,
+      "deduplicationMs": 0.09,
+      "truncationMs": 0.09,
+      "knapsackMs": 1.98,
+      "totalMs": 2.88
+    },
+    "memoryMb": {
+      "baselineRssMb": 69,
+      "peakRssMb": 97.1,
+      "postRssMb": 97.2,
+      "dbSizeBytes": 2686056
+    }
+  },
+  {
+    "fixtureName": "Fixture B (Medium)",
+    "fileCount": 500,
+    "coldIndexingMs": 441.3,
+    "warmIndexingMs": 47.1,
+    "incrementalModMs": 48,
+    "incrementalDelMs": 52,
+    "retrievalLatency": {
+      "meanMs": 1.7,
+      "p50Ms": 1.68,
+      "p95Ms": 1.77,
+      "p99Ms": 3.87,
+      "lexicalChannelMs": 0.55,
+      "symbolChannelMs": 0.77,
+      "structuralChannelMs": 0.44,
+      "hybridTotalMs": 1.7
+    },
+    "assemblyLatency": {
+      "prepMs": 0.25,
+      "estimationMs": 0.19,
+      "deduplicationMs": 0.02,
+      "truncationMs": 0.01,
+      "knapsackMs": 0.57,
+      "totalMs": 0.79
+    },
+    "memoryMb": {
+      "baselineRssMb": 97,
+      "peakRssMb": 117.9,
+      "postRssMb": 102.6,
+      "dbSizeBytes": 4610744
+    }
+  },
+  {
+    "fixtureName": "Fixture D (Monorepo)",
+    "fileCount": 18,
+    "coldIndexingMs": 9.9,
+    "warmIndexingMs": 2,
+    "incrementalModMs": 2.3,
+    "incrementalDelMs": 2,
+    "retrievalLatency": {
+      "meanMs": 0.31,
+      "p50Ms": 0.31,
+      "p95Ms": 0.34,
+      "p99Ms": 0.37,
+      "lexicalChannelMs": 0.13,
+      "symbolChannelMs": 0.14,
+      "structuralChannelMs": 0.11,
+      "hybridTotalMs": 0.31
+    },
+    "assemblyLatency": {
+      "prepMs": 0.25,
+      "estimationMs": 0.14,
+      "deduplicationMs": 0.02,
+      "truncationMs": 0,
+      "knapsackMs": 0.45,
+      "totalMs": 0.61
+    },
+    "memoryMb": {
+      "baselineRssMb": 100.6,
+      "peakRssMb": 103.6,
+      "postRssMb": 103.7,
+      "dbSizeBytes": 1750816
+    }
+  },
+  {
+    "fixtureName": "Fixture C (Large)",
+    "fileCount": 4994,
+    "coldIndexingMs": 8466.6,
+    "warmIndexingMs": 464.8,
+    "incrementalModMs": 472.7,
+    "incrementalDelMs": 514.7,
+    "retrievalLatency": {
+      "meanMs": 12.94,
+      "p50Ms": 10.62,
+      "p95Ms": 23.39,
+      "p99Ms": 24.99,
+      "lexicalChannelMs": 3.01,
+      "symbolChannelMs": 5.01,
+      "structuralChannelMs": 15.84,
+      "hybridTotalMs": 12.94
+    },
+    "assemblyLatency": {
+      "prepMs": 0.25,
+      "estimationMs": 0.13,
+      "deduplicationMs": 0.02,
+      "truncationMs": 0,
+      "knapsackMs": 0.5,
+      "totalMs": 0.65
+    },
+    "memoryMb": {
+      "baselineRssMb": 103.6,
+      "peakRssMb": 106.4,
+      "postRssMb": 106.4,
+      "dbSizeBytes": 19062192
+    }
+  }
+]

@@ -1,0 +1,140 @@
+[data-component="logo-mark"] {
+  width: 16px;
+  aspect-ratio: 4/5;
+  flex-shrink: 0;
+}
+
+[data-component="brand-emblem"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--cf-radius-md, 8px);
+  border: 1px solid var(--v2-border-border-base);
+  background:
+    radial-gradient(circle at 24% 20%, color-mix(in srgb, var(--v2-background-bg-accent) 16%, transparent), transparent 65%),
+    var(--v2-background-bg-layer-01);
+  box-shadow: var(--v2-elevation-raised);
+  transition:
+    transform var(--cf-duration-fast, 140ms) var(--cf-ease-standard, ease),
+    border-color var(--cf-duration-fast, 140ms) var(--cf-ease-standard, ease);
+}
+
+[data-component="brand-emblem"][data-size="small"] {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--cf-radius-sm, 6px);
+}
+
+[data-component="brand-emblem"][data-size="large"] {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--cf-radius-lg, 10px);
+}
+
+[data-component="brand-emblem"] .brand-emblem-mark {
+  width: 14px;
+}
+
+[data-component="brand-emblem"][data-size="small"] .brand-emblem-mark {
+  width: 11px;
+}
+
+[data-component="brand-emblem"][data-size="large"] .brand-emblem-mark {
+  width: 18px;
+}
+
+[data-component="brand-emblem"] .brand-emblem-dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: var(--v2-icon-icon-accent);
+  opacity: 0.9;
+}
+
+[data-component="brand-emblem"]:hover {
+  border-color: var(--v2-border-border-accent);
+  transform: translateY(-1px);
+}
+
+[data-component="brand-loader"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: var(--v2-icon-icon-base);
+}
+
+[data-component="brand-loader"][data-size="small"] {
+  width: 16px;
+  height: 16px;
+}
+
+[data-component="brand-loader"][data-size="large"] {
+  width: 28px;
+  height: 28px;
+}
+
+[data-component="brand-loader"] svg {
+  width: 100%;
+  height: 100%;
+}
+
+[data-component="brand-loader"] .cf-brand-block {
+  fill: currentColor;
+  transform-origin: center;
+  animation: cf-brand-block-pulse 1.5s var(--cf-ease-standard, ease-in-out) infinite;
+}
+
+[data-component="brand-loader"] .cf-brand-block-top {
+  animation-delay: 0ms;
+}
+
+[data-component="brand-loader"] .cf-brand-block-spine {
+  animation-delay: 140ms;
+}
+
+[data-component="brand-loader"] .cf-brand-block-bottom {
+  animation-delay: 280ms;
+}
+
+[data-component="brand-loader"] .cf-brand-block-core {
+  fill: var(--v2-icon-icon-accent);
+  animation-delay: 420ms;
+}
+
+@keyframes cf-brand-block-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.95);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-component="brand-emblem"],
+  [data-component="brand-loader"] .cf-brand-block {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    opacity: 0.9;
+  }
+}
+
+:root[data-motion="reduce"] [data-component="brand-emblem"],
+:root[data-motion="reduce"] [data-component="brand-loader"] .cf-brand-block {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+  opacity: 0.9;
+}

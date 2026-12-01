@@ -1,0 +1,211 @@
+[data-component="cf-illustration"] {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 116px;
+  height: 80px;
+  flex-shrink: 0;
+  animation: cf-panel-enter var(--cf-duration-slow, 280ms) var(--cf-ease-out, ease-out) both;
+}
+
+[data-component="cf-illustration"] svg {
+  width: 100%;
+  height: 100%;
+}
+
+[data-component="cf-illustration"] .cf-svg-node {
+  transform-origin: center;
+  animation: cf-node-pulse 3.2s var(--cf-ease-standard, ease-in-out) infinite;
+}
+
+[data-component="cf-illustration"] .cf-svg-node-delay {
+  animation-delay: 1.4s;
+}
+
+[data-component="cf-illustration"] .cf-svg-orbit {
+  transform-origin: 60px 42px;
+  animation: cf-orbit-drift 28s linear infinite;
+}
+
+[data-component="cf-empty-state"] {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+  padding: 28px 20px;
+  text-align: center;
+  border-radius: var(--cf-radius-lg, 10px);
+  overflow: hidden;
+  animation: cf-panel-enter var(--cf-duration-base, 200ms) var(--cf-ease-out, ease-out) both;
+}
+
+[data-component="cf-empty-state"][data-compact="true"] {
+  padding: 20px 16px;
+  gap: 10px;
+}
+
+[data-component="cf-empty-state"][data-compact="true"] [data-component="cf-illustration"] {
+  width: 92px;
+  height: 64px;
+}
+
+.cf-empty-spotlight {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      260px 140px at 50% 24%,
+      color-mix(in srgb, var(--v2-background-bg-accent) 9%, transparent),
+      transparent 70%
+    );
+}
+
+.cf-empty-copy {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  max-width: 340px;
+}
+
+.cf-empty-title {
+  color: var(--v2-text-text-base);
+  font-size: 13px;
+  font-weight: 550;
+  line-height: var(--line-height-compact, 1.35);
+  letter-spacing: -0.01em;
+}
+
+.cf-empty-description {
+  margin: 0;
+  color: var(--v2-text-text-muted);
+  font-size: 12px;
+  font-weight: 440;
+  line-height: 1.5;
+}
+
+.cf-empty-actions {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+/* Subtle atmospheric grid + radial ambient background surface */
+.cf-ambient-canvas {
+  background-image:
+    radial-gradient(
+      680px 340px at 50% 22%,
+      color-mix(in srgb, var(--v2-background-bg-accent) 7%, transparent),
+      transparent 72%
+    ),
+    linear-gradient(
+      to right,
+      color-mix(in srgb, var(--v2-border-border-muted) 28%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--v2-border-border-muted) 28%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+  background-position: center top, -1px -1px, -1px -1px;
+}
+
+/* Peripheral technical line-art corner doodles */
+[data-component="cf-technical-doodles"] {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--v2-border-border-base);
+  opacity: 0.42;
+}
+
+.cf-doodle {
+  position: absolute;
+  width: 112px;
+  height: auto;
+}
+
+.cf-doodle-tl {
+  top: 14px;
+  left: 14px;
+  width: 96px;
+}
+
+.cf-doodle-bl {
+  bottom: 14px;
+  left: 14px;
+}
+
+.cf-doodle-br {
+  bottom: 14px;
+  right: 14px;
+}
+
+@media (max-width: 640px) {
+  .cf-doodle {
+    opacity: 0.5;
+    transform: scale(0.85);
+  }
+}
+
+@keyframes cf-panel-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cf-node-pulse {
+  0%,
+  100% {
+    opacity: 0.65;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes cf-orbit-drift {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-component="cf-illustration"],
+  [data-component="cf-illustration"] .cf-svg-node,
+  [data-component="cf-illustration"] .cf-svg-orbit,
+  [data-component="cf-empty-state"] {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:root[data-motion="reduce"] [data-component="cf-illustration"],
+:root[data-motion="reduce"] [data-component="cf-illustration"] .cf-svg-node,
+:root[data-motion="reduce"] [data-component="cf-illustration"] .cf-svg-orbit,
+:root[data-motion="reduce"] [data-component="cf-empty-state"] {
+  animation: none !important;
+  transition: none !important;
+}
+

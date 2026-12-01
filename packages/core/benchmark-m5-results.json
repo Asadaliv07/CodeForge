@@ -1,0 +1,22 @@
+{
+  "regTimeMs": 4.071709000000055,
+  "coldLoadTimeMs": 3401.5837500000002,
+  "warmLoadTimeMs": 0.5156669999996666,
+  "firstTokenTimeMs": 683.5942910000003,
+  "tokenCount": 128,
+  "totalInferTimeMs": 15018.077833,
+  "tokensPerSec": 8.929515990231552,
+  "cancelLatencyMs": 54.89070899999933,
+  "unloadTimeMs": 1064.1466250000012,
+  "hardware": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpuCores": 10,
+    "totalMemoryBytes": 17179869184,
+    "freeMemoryBytes": 79151104,
+    "gpuBackend": "metal",
+    "gpuDeviceName": "Apple Silicon (Metal Unified Memory)",
+    "gpuVramBytes": 17179869184
+  },
+  "modelPath": "/Users/asadalishaikh/.hermes/models/Qwen3.5-9B-Q4_K_M.gguf"
+}

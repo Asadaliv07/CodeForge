@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-11-21T09:01:31.638Z",
+  "platform": "darwin arm64",
+  "microbenchmarks": [
+    {
+      "name": "Token Estimation Throughput",
+      "operationsCount": 50000,
+      "durationMs": 770.6,
+      "throughputOpsPerSec": 64885
+    },
+    {
+      "name": "Priority Sorting & Tie-Breaking",
+      "operationsCount": 10000,
+      "durationMs": 3.03,
+      "throughputOpsPerSec": 3302874
+    },
+    {
+      "name": "Deduplication Throughput",
+      "operationsCount": 10000,
+      "durationMs": 4.28,
+      "throughputOpsPerSec": 2337177
+    },
+    {
+      "name": "Structure-Aware Truncation Speed",
+      "operationsCount": 5000,
+      "durationMs": 134.25,
+      "throughputOpsPerSec": 37244
+    }
+  ],
+  "assemblyScenarios": [
+    {
+      "scenario": "10 Items (Small Context)",
+      "totalCandidates": 10,
+      "includedCount": 12,
+      "totalTokens": 1317,
+      "durationMs": 0.46
+    },
+    {
+      "scenario": "100 Items (Medium Context)",
+      "totalCandidates": 100,
+      "includedCount": 32,
+      "totalTokens": 3081,
+      "durationMs": 1.6
+    },
+    {
+      "scenario": "1,000 Items (Stress Test)",
+      "totalCandidates": 1000,
+      "includedCount": 52,
+      "totalTokens": 3040,
+      "durationMs": 6.09
+    }
+  ],
+  "memoryRssMb": 57.69
+}
